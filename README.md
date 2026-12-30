@@ -2,6 +2,8 @@
 
 I’m **Sathwik Madhusudan**, a software engineer at **HPE** in Bengaluru.
 
+**[Night Shift · my portfolio](https://sathwik-madhusudan.github.io/)** — Pick a project from Chef Nori’s menu or try *Ramen Rush*: seven orders, three stoves.
+
 During HPE’s Catch Them Young programme in college, I built the first fine-tuning prototype with Falcon-7B to answer questions from a cluster management manual. Now I build Python tools that help admins test hardware across high-performance computing (HPC) clusters.
 
 > **With great compute comes the ability to be wrong very, very fast.**
