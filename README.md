@@ -1,10 +1,10 @@
-![Hey, I’m Sathwik. Software, HPC and AI. Spider-Man in headphones works on a laptop overlooking the city at night.](assets/night-shift.png)
+![“It works. But why?” Spider-Man swings above a neon skyline and shoots a second web towards the reader.](assets/night-shift.png)
 
-I’m **Sathwik Madhusudan**, a software engineer at **HPE** in Bengaluru.
+My most optimistic estimate? **“One last question.”** I’ll keep asking why, yap about the answer, then rewrite the one-line explanation six times.
 
-**[Night Shift · my portfolio](https://sathwik-madhusudan.github.io/)** — Pick a project from Chef Nori’s menu or try *Ramen Rush*: seven orders, three stoves.
+**[Night Shift · my portfolio](https://sathwik-madhusudan.github.io/)**<br>Pick a project from Chef Nori’s menu or try *Ramen Rush*: seven orders, three stoves.
 
-During HPE’s Catch Them Young programme in college, I built the first fine-tuning prototype with Falcon-7B to answer questions from a cluster management manual. Now I build Python tools that help admins test hardware across high-performance computing (HPC) clusters.
+During HPE’s Catch Them Young programme, I prototyped a Falcon-7B assistant for a cluster management manual. Now I’m a software engineer at **HPE** in Bengaluru, building Python tools for hardware diagnostics across high-performance computing (HPC) clusters.
 
 > **With great compute comes the ability to be wrong very, very fast.**
 
